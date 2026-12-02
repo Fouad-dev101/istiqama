@@ -1,0 +1,9 @@
+{
+  "appId": "com.fouad.istiqama",
+  "appName": "Istiqama",
+  "webDir": "www",
+  "android": { "backgroundColor": "#0A1226" },
+  "plugins": {
+    "LocalNotifications": { "iconColor": "#C6A96B" }
+  }
+}
