@@ -1,0 +1,27 @@
+/* Istiqama design system: tokens, themes, typography, base. */
+:root{
+  --bg:#0A1226;--bg2:#111D35;--card:#16223B;--ivory:#F5F0E6;--muted:#A6B0C3;--gold:#C9A45C;--gold-light:#E4C98D;--teal:#4C9A91;--danger:#d98a82;
+  --text:var(--ivory);--line:rgba(245,240,230,.10);--line2:rgba(245,240,230,.18);--shadow:0 10px 30px rgba(0,0,0,.35);--on-gold:#0A1226;
+  --sf:'Cormorant Garamond','Amiri',Georgia,serif;--sn:'Inter','Amiri',system-ui,-apple-system,'Segoe UI',sans-serif;--ar:'Amiri','Amiri Quran',serif;--quran:'Amiri Quran','Amiri',serif;
+  --r:16px;--r-sm:12px;--s1:4px;--s2:8px;--s3:12px;--s4:16px;--s5:24px;--s6:32px;--ease:cubic-bezier(.2,.8,.2,1);
+  color-scheme:dark;
+}
+:root[data-theme=light]{
+  --bg:#F5F0E6;--bg2:#EDE6D6;--card:#FFFFFF;--muted:#5B6579;--gold:#8E6F2E;--gold-light:#B08A3E;--teal:#2D7A71;--danger:#B04A42;
+  --text:#0A1226;--line:rgba(10,18,38,.10);--line2:rgba(10,18,38,.20);--shadow:0 8px 24px rgba(10,18,38,.10);--on-gold:#FFFFFF;color-scheme:light;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{background:var(--bg);scroll-padding-top:calc(env(safe-area-inset-top,0px) + 70px)}
+body{margin:0;background:var(--bg);color:var(--text);font:400 16px/1.55 var(--sn);padding-top:env(safe-area-inset-top,0px);-webkit-font-smoothing:antialiased}
+body.noscroll{overflow:hidden}
+:root[dir=rtl] body,:root[lang=ar] body{font-family:var(--ar);font-size:17px;line-height:1.7}
+h1,h2,h3{font-family:var(--sf);font-weight:600;margin:0;letter-spacing:.2px}
+:root[lang=ar] h1,:root[lang=ar] h2,:root[lang=ar] h3{font-family:var(--ar);font-weight:700;letter-spacing:0}
+h1{font-size:30px;line-height:1.15}h2{font-size:22px}h3{font-size:19px}
+p{margin:0 0 var(--s3)}a{color:var(--gold)}
+.muted{color:var(--muted)}.gold{color:var(--gold)}.small{font-size:13px}.center{text-align:center}
+.tnum{font-variant-numeric:tabular-nums}
+.ar{font-family:var(--quran);direction:rtl;line-height:2.1}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px;border-radius:8px}
+@media (prefers-reduced-motion:reduce){*{animation-duration:.001ms!important;transition-duration:.001ms!important}}

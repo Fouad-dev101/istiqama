@@ -1,0 +1,39 @@
+{
+ "id": "quran-v1",
+ "generatedBy": "scripts/build-quran-data.mjs",
+ "arabic": {
+  "file": "quran.ar.json",
+  "text": "Uthmani (Hafs), as published in quran-json",
+  "originalSource": "The Noble Quran Encyclopedia (quranenc.com), via npm package quran-json",
+  "package": "quran-json@3.1.2",
+  "license": "CC-BY-SA-4.0 (package) - attribution and share-alike apply to these data files"
+ },
+ "translations": {
+  "en": {
+   "file": "quran.en.json",
+   "author": "Saheeh International (Umm Muhammad)",
+   "via": "tanzil.net/trans/en.sahih, through quran-json"
+  },
+  "fr": {
+   "file": "quran.fr.json",
+   "author": "Muhammad Hamidullah",
+   "via": "tanzil.net/trans/fr.hamidullah, through quran-json"
+  }
+ },
+ "counts": {
+  "surahs": 114,
+  "ayahs": 6236,
+  "juz": 30
+ },
+ "verification": {
+  "structure": "Surah and ayah counts match quran-meta@7.1.0 (Hafs) for all 114 surahs and total 6236; translations align 1:1 with the Arabic text.",
+  "independentTextCheck": "Arabic text compared verse by verse against a second independent dataset (npm \"quran\" 0.0.9, SQLite). After normalising diacritics and removing a prefixed basmala that dataset adds to verse 1 of 112 surahs, 6234 of 6236 verses are identical. The 2 differences (12:39 and 12:41) are a spelling variant of the single word \"sahibay\" (dagger alif vs alif maqsura), not a wording difference.",
+  "humanReview": "NOT DONE. Pending review by a qualified person before any public release."
+ },
+ "sha256": {
+  "quran.ar.json": "16afa147e9ad283a8da41fa52a8edb0d6bb4313896ee8def9aa1fc8e8364c16f",
+  "quran.en.json": "b4e707004c5c4c8b816b48bd9af4878bf982601ce0a59c239931ae05f84f8952",
+  "quran.fr.json": "3ed38e30ae10135f1eb0eccaf9b032f1c4b4a2ee8a0a68668b27ad6cb2ffdbcf"
+ },
+ "status": "machine-verified, human review pending"
+}

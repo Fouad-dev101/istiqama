@@ -1,18 +1,27 @@
 {
   "name": "istiqama",
-  "version": "1.0.0",
+  "version": "0.2.0",
   "private": true,
   "scripts": {
+    "test": "node --test tests/engine.test.js tests/logic.test.js tests/data.test.js tests/quran-data.test.js tests/i18n.test.js tests/project.test.js",
     "sync": "cap sync android",
-    "open": "cap open android"
+    "open": "cap open android",
+    "stamp": "node scripts/stamp-build.mjs",
+    "data:build": "node scripts/build-quran-data.mjs",
+    "e2e": "python3 tests/e2e/smoke.py && python3 tests/e2e/offline.py",
+    "serve": "cd www && python3 -m http.server 8765"
   },
   "dependencies": {
     "@capacitor/android": "^6.2.0",
     "@capacitor/core": "^6.2.0",
-    "@capacitor/local-notifications": "^6.1.0"
+    "@capacitor/local-notifications": "^6.1.0",
+    "@capacitor/filesystem": "^6.0.2",
+    "@capacitor/share": "^6.0.3"
   },
   "devDependencies": {
     "@capacitor/assets": "^3.0.5",
-    "@capacitor/cli": "^6.2.0"
+    "@capacitor/cli": "^6.2.0",
+    "quran-json": "3.1.2",
+    "quran-meta": "7.1.0"
   }
 }
